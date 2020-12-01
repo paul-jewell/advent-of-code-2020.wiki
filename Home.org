@@ -4,5 +4,6 @@ This is my opportunity to apply my lisp lessons, derived from several sources:
 - [[https://www.apress.com/gp/book/9781590592397][Practical Common Lisp]] - by Peter Seibel. You can also download a free copy from [[http://www.gigamonkeys.com/book/][here]], but if you can afford the book, why not support the author and publisher. APress are also activly publishing new lisp material - have a look through their website.
 * Warning!
 My lisp may not be very idiomatic - I come from a background of C, and later C++ (not to a high standard...) with a small detour through Clojure. I want to learn how to make better code in lisp, which is why I am doing this challenge. Following my first efforts, I am reviewing other submissions on Github, and learning from these (better!) submissions. You can see my efforts if you look back through the git commits - I commit my version before making changes. Constructive comments always welcome!
-
+* Notes from submissions
+** [[Day 1][Day 1]]
 
